@@ -32,7 +32,7 @@
     "move:templates": "sh scripts/move-templates.sh",
     "move:python": "sh scripts/move-python.sh",
     "move:dot-files": "sh scripts/move-dot-files.sh",
-    "build": "sh scripts/build.sh",
+    "build": "node init && sh scripts/build.sh",
     "test": "jest",
     "lint": "biome check .",
     "lint:plugins": "eslint --config ../../eslint.config.js"

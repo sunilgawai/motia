@@ -8,7 +8,7 @@
     "move:python": "mkdir -p dist/src/python && cp src/python/*.py dist/src/python",
     "move:rb": "mkdir -p dist/src/ruby && cp src/ruby/*.rb dist/src/ruby",
     "move:steps": "cp src/steps/*.ts dist/src/steps",
-    "build": "rm -rf dist && tsc && npm run move:python && npm run move:rb && npm run move:steps",
+    "build": "node init && rm -rf dist && tsc && npm run move:python && npm run move:rb && npm run move:steps",
     "lint": "biome check .",
     "watch": "tsc --watch",
     "test": "jest",

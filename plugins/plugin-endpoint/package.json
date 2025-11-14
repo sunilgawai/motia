@@ -21,9 +21,9 @@
     "dist"
   ],
   "scripts": {
-    "build": "vite build",
-    "dev": "vite build --watch",
-    "build:css": "postcss src/styles.css -o dist/styles.css",
+    "build": "node init && vite build",
+    "dev": "node init && vite build --watch",
+    "build:css": "node init && postcss src/styles.css -o dist/styles.css",
     "clean": "rm -rf dist"
   },
   "dependencies": {

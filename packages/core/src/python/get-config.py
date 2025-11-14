@@ -64,4 +64,6 @@ if __name__ == "__main__":
     file_path = sys.argv[1]
 
     import asyncio
+import utils.transport
+import utils.session
     asyncio.run(run_python_module(file_path))

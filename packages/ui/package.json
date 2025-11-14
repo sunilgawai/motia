@@ -21,8 +21,8 @@
     "README.md"
   ],
   "scripts": {
-    "build": "vite build && tsc --emitDeclarationOnly --declaration --outDir dist",
-    "dev": "vite build --watch",
+    "build": "node init && vite build && tsc --emitDeclarationOnly --declaration --outDir dist",
+    "dev": "node init && vite build --watch",
     "lint": "biome check .",
     "lint:plugins": "eslint --config ../../eslint.config.js",
     "storybook": "storybook dev -p 6006",

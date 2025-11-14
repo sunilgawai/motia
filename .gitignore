@@ -17,8 +17,6 @@ reports/
 bs.sh
 
 # Environment and secrets
-.env
-.env.*
 !.env.example
 
 **/storybook-static/
@@ -41,7 +39,6 @@ playground/reports/unit/
 
 # IDEs and editors
 .idea/
-.vscode/
 *.sublime-project
 *.sublime-workspace
 .project
@@ -95,3 +92,7 @@ agents/**/components/
 
 playground/motia-workbench.json
 playground/openapi.json
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat

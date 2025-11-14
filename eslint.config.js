@@ -27,4 +27,4 @@ module.exports = [
       ...pluginJest.configs.recommended.rules,
     },
   },
-]
+];

@@ -19,4 +19,4 @@ module.exports = [
       files: ['middleware.ts', 'tailwind.config.ts', 'vite.config.ts'],
     }
   }),
-]
+];
