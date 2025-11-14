@@ -5,7 +5,7 @@
   "types": "dist/index.d.ts",
   "version": "0.9.4-beta.150",
   "scripts": {
-    "build": "rm -rf dist && tsc",
+    "build": "node init && rm -rf dist && tsc",
     "lint": "biome check .",
     "watch": "tsc --watch"
   },
